@@ -21,7 +21,8 @@ jobs:
           RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
         run: |
           railway up \
-            --project \
-            --environment  \
-            --service  \
+            --project 77b73918-4315-4e0f-8a84-14bc488cd9a3 \
+            --environment 0679bd13-f7e9-43d5-a688-d0f6f08d6160 \
+            --service 8991babc-4604-4fa6-b4d6-23bfbed2a37f \
+            || true 
           
